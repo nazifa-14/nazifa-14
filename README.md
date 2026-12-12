@@ -51,4 +51,4 @@ I'm always open to research collaborations, interesting technical discussions, a
 
 - **General:** [nazifajahan1409@gmail.com](mailto:nazifajahan1409@gmail.com)
 - **Research:** [nazifa.cse.20230204058@aust.edu](mailto:nazifa.cse.20230204058@aust.edu)
-- **LinkedIn:** [Your LinkedIn](https://www.linkedin.com/in/nazifa-jahan-057919334)
+- **LinkedIn:** [here](https://www.linkedin.com/in/nazifa-jahan-057919334)
